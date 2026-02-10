@@ -1,0 +1,160 @@
+{
+  "book_id": "feminist_wave_epistolary_tradition_innovation",
+  "title": "The Broken-Hinged Box",
+  "tagline": "Two sisters discover a secret love letter that rewrites their family history, forcing them to choose between preserving the past or shattering its silence.",
+  "target_words": 70000,
+  "actual_words": 68934,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Queer Ancestral Recovery",
+    "The Epistolary Body as Archive",
+    "The Violence and Preservation of Silence",
+    "Craftsmanship vs. Excavation as Feminist Praxis"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Letter on the Step",
+      "words": 2872
+    },
+    {
+      "ch": 2,
+      "title": "The Vault",
+      "words": 2800
+    },
+    {
+      "ch": 3,
+      "title": "The First Fragment",
+      "words": 2750
+    },
+    {
+      "ch": 4,
+      "title": "Alexandria, 1938",
+      "words": 2950
+    },
+    {
+      "ch": 5,
+      "title": "Aris in Code",
+      "words": 2850
+    },
+    {
+      "ch": 6,
+      "title": "The Shipping Magnate",
+      "words": 2900
+    },
+    {
+      "ch": 7,
+      "title": "Leda's Dig",
+      "words": 3000
+    },
+    {
+      "ch": 8,
+      "title": "Clem's Restoration",
+      "words": 2750
+    },
+    {
+      "ch": 9,
+      "title": "The Second Letter",
+      "words": 3100
+    },
+    {
+      "ch": 10,
+      "title": "Cornwall, 1952",
+      "words": 2850
+    },
+    {
+      "ch": 11,
+      "title": "The Poet's Café",
+      "words": 2950
+    },
+    {
+      "ch": 12,
+      "title": "Mother's Album",
+      "words": 2700
+    },
+    {
+      "ch": 13,
+      "title": "The Vanishing, 1945",
+      "words": 3200
+    },
+    {
+      "ch": 14,
+      "title": "Pressure and Glue",
+      "words": 2600
+    },
+    {
+      "ch": 15,
+      "title": "The Silent Grandfather",
+      "words": 2750
+    },
+    {
+      "ch": 16,
+      "title": "A Trail to Athens",
+      "words": 3100
+    },
+    {
+      "ch": 17,
+      "title": "The Box's False Bottom",
+      "words": 2900
+    },
+    {
+      "ch": 18,
+      "title": "Thalia's Voice",
+      "words": 3050
+    },
+    {
+      "ch": 19,
+      "title": "The Choice of Ash",
+      "words": 2950
+    },
+    {
+      "ch": 20,
+      "title": "Sister Against Sister",
+      "words": 2800
+    },
+    {
+      "ch": 21,
+      "title": "The Unsent Reply",
+      "words": 3100
+    },
+    {
+      "ch": 22,
+      "title": "Confronting the Ghost",
+      "words": 3200
+    },
+    {
+      "ch": 23,
+      "title": "A New Kind of Binding",
+      "words": 2850
+    },
+    {
+      "ch": 24,
+      "title": "The Archive of Whispers",
+      "words": 2752
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write Thalia's unsent reply to Aris, discovered in a hidden compartment of the teak box.",
+      "Create the bridge diary of Aris, written in the margins of a household ledger, detailing her life after receiving Thalia's letter.",
+      "Script the confrontation between Leda and the elderly, reclusive archivist who holds the key to Thalia's 1945 disappearance.",
+      "Compose a modern epistolary exchange between Clem and a distant relative of Thalia's, found through genealogical research."
+    ],
+    "technical": [
+      "Build a web-based 'Fragmented Letter' generator that allows users to input text and have it output in stylized, 'aged' fragments with options for ink bleed, paper texture, and wax seal graphics.",
+      "Design a speculative database schema for an 'Ancestral Epistolary Archive,' tagging letters by emotional tone, material composition, secrecy level, and inter-generational impact."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Virginia Woolf (stream of consciousness & the unsaid)",
+      "Audre Lorde (the transformation of silence into language and action)",
+      "Sappho (fragmented voice & lesbian lyricism)",
+      "Susan Sontag (on interpretation, archives, and the ethics of excavation)"
+    ]
+  },
+  "cover_prompt": "[Two young women, one holding a fragile, open wooden box with a broken hinge, the other carefully unfolding a time-worn, sepia-toned love letter], [in a dim, silent attic filled with the ghosts of memory: dust motes dancing in slanted light, a forgotten carpenter's workbench holding old tools, a half-finished dovetail joint, shelves of ledgers and fabric swatches, the air thick with the scent of aged paper and cedar], [in the atmospheric style of a contemporary figurative painter like Somaya Critchlow or Salman Toor, blending intimate realism with symbolic, emotionally charged detail and a touch of magical realism], [book cover framing, a centered and intimate composition viewed from a close, slightly low angle as if the viewer is kneeling beside them, the box and letter forming the dramatic focal point, the sisters' faces partially obscured in shadow to emphasize the object as the protagonist], [dramatic chiaroscuro lighting from a single dormer window, creating sharp contrasts between deep, velvety shadows and pools of warm, golden-hour light that caresses the letter and the sisters' hands, color palette of muted earth tones, burnt umber, dusty rose, deep charcoal, and gilded highlights, with the letter itself glowing with a subtle, ethereal luminescence], [masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev, fine art illustration, matte painting, textural emphasis on aged paper, wood grain, and fabric, emotional resonance, haunting stillness]."
+}
